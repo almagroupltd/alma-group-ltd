@@ -22,6 +22,7 @@ header{height:82px;display:flex;align-items:center;background:#fff;border-bottom
 .hero-content{max-width:690px;padding:100px 0}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--gold)}h1{font-family:Georgia,serif;font-size:clamp(44px,6.4vw,76px);line-height:1.06;font-weight:400;margin:20px 0}.hero p{font-size:17px;color:#e6eaf0;max-width:540px;margin:0 0 32px}.btn{display:inline-block;background:var(--gold);color:#14263F;padding:15px 24px;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:800}.btn:hover{background:#ffbd5c}.section{padding:94px 0}.intro{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}.intro h2,.section-heading h2{font:400 clamp(34px,4vw,48px)/1.15 Georgia,serif;margin:12px 0 18px}.intro p{color:var(--muted);font-size:15px}.intro-photo{height:430px;background:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85') center/cover}.section-heading{text-align:center;max-width:650px;margin:0 auto 48px}.section-heading p{color:var(--muted);margin:0}.services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:32px 27px;border:1px solid var(--line);min-height:210px}.service .num{font:italic 18px Georgia;color:var(--gold)}.service h3{font:400 23px Georgia;margin:18px 0 10px}.service p{font-size:14px;color:var(--muted);margin:0}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:230px 230px;gap:16px}.gallery-grid div{background-size:cover;background-position:center}.gallery-grid .g1{grid-row:span 2;background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85')}.gallery-grid .g2{background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85')}.gallery-grid .g3{background-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85')}.contact{background:var(--navy);color:white}.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.contact h2{font:400 46px/1.12 Georgia,serif;margin:12px 0 18px}.contact p{color:#d5dde8}.contact-details{border-top:1px solid rgba(255,255,255,.25);margin-top:28px}.detail{padding:17px 0;border-bottom:1px solid rgba(255,255,255,.25);display:flex;gap:18px}.detail strong{width:82px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c5cfdd}.detail a,.detail span{font-size:14px}.contact-card{background:#fff;color:var(--ink);padding:35px}.contact-card h3{font:400 25px Georgia;margin:0 0 12px}.contact-card p{color:var(--muted);font-size:14px}.contact-card .btn{margin-top:14px}footer{background:#0C1828;color:#bcc6d4;padding:24px 0;font-size:11px;letter-spacing:.5px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
 #about .eyebrow,#services .eyebrow,#work .eyebrow,.service .num{color:var(--rust)}.navlinks a:hover{color:var(--rust)}a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}.hero a:focus-visible,.contact a:focus-visible{outline-color:var(--gold)}.contact-card a:focus-visible{outline-color:var(--rust)}.detail a{overflow-wrap:anywhere}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:760px){.navlinks{display:none}.nav{gap:10px}.brand{font-size:22px;gap:7px}.brand svg{width:40px;height:40px}.nav-cta{padding:10px 12px;font-size:11px;white-space:nowrap}.hero{min-height:570px}.hero-content{padding:80px 0}.section{padding:68px 0}.intro,.contact-inner{grid-template-columns:1fr;gap:34px}.intro-photo{height:300px}.service-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px}.gallery-grid .g1{grid-row:span 2}.contact h2{font-size:39px}.footer-inner{flex-direction:column}}
+.msg{width:min(520px,calc(100% - 28px));max-height:92vh;overflow:auto;border:0;padding:28px;background:#fff;color:var(--ink)}.msg::backdrop{background:rgba(12,24,40,.7)}.msg h3{font:400 27px Georgia,serif;margin:0 0 8px}.msg label{display:block;font-size:12px;font-weight:700;margin-top:14px}.msg input,.msg textarea{display:block;width:100%;margin-top:4px;padding:11px;font:16px Arial,sans-serif;border:1px solid #9aa3ad}.msg .btn{border:0;cursor:pointer;margin:18px 10px 0 0}.msg .close{background:#e4e6e0}.msg small{display:block;color:var(--muted);margin-top:14px}.msg [hidden]{display:none}
 </style>
 </head>
 <body>
@@ -65,10 +66,43 @@ header{height:82px;display:flex;align-items:center;background:#fff;border-bottom
     </div>
   </div>
   <div class="contact-card"><h3>Get in touch</h3><p>For project inquiries, estimates or general questions, give us a call or send an email. We look forward to hearing from you.</p>
-    <a class="btn" href="mailto:almagroupltd@yahoo.com?subject=Construction%20or%20Renovation%20Inquiry">Email Alma Group</a>
+    <a class="btn" id="open-form" href="mailto:almagroupltd@yahoo.com?subject=Construction%20or%20Renovation%20Inquiry">Email Alma Group</a>
   </div>
 </div></section>
 </main>
 <footer><div class="wrap footer-inner"><span>© <span id="year">2027</span> ALMA GROUP LTD. ALL RIGHTS RESERVED.</span><span>GENERAL CONSTRUCTION & RENOVATION · RICHMOND HILL, ON</span></div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script>document.getElementById("year").textContent=Math.max(2027,new Date().getFullYear());</script>
+<dialog class="msg" id="msg" aria-labelledby="msg-title">
+<form id="msg-form">
+<h3 id="msg-title">Send us a message</h3>
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<input name="_honey" tabindex="-1" autocomplete="off" hidden>
+<p id="msg-status" role="status"></p>
+<button class="btn" type="submit">Send message</button><button class="btn close" type="button" id="msg-close">Close</button>
+<small>Please give an email or phone number. Messages are delivered by FormSubmit, a third-party service.</small>
+</form>
+</dialog>
+<script>
+(function(){
+var box=document.getElementById("msg"),form=document.getElementById("msg-form"),status=document.getElementById("msg-status"),send=form.querySelector("[type=submit]");
+if(!box.showModal)return;
+document.getElementById("open-form").addEventListener("click",function(e){e.preventDefault();status.textContent="";box.showModal();});
+document.getElementById("msg-close").addEventListener("click",function(){box.close();});
+form.addEventListener("submit",function(e){
+e.preventDefault();
+var d=Object.fromEntries(new FormData(form));
+if(!d.email.trim()&&!d.phone.trim()){status.textContent="Please add an email or phone number so we can reply.";return;}
+d._subject="New website inquiry";
+send.disabled=true;status.textContent="Sending...";
+fetch("https://formsubmit.co/ajax/almagroupltd@yahoo.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)})
+.then(function(r){return r.json();})
+.then(function(j){if(String(j.success)!=="true")throw 0;form.reset();status.textContent="Thank you. Your message has been sent.";})
+.catch(function(){status.textContent="Sorry, it didn't send. Please call 416 837 1701 or email almagroupltd@yahoo.com.";})
+.finally(function(){send.disabled=false;});
+});
+})();
+</script>
 </body></html>
